@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expo FCAS 2025 - Universidad Veracruzana</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <a href="https://www.uv.mx/" target="_blank">
+      <img src="LogoUV.jpg" alt="Logo UV" class="logo">
+    </a>
+    <h1>Expo FCAS 2025</h1>
+    <p>Facultad de Ciencias Administrativas y Sociales · Universidad Veracruzana · Xalapa</p>
+    <p class="fecha-lugar">📍 Galería de Artes FCAS · 4 de diciembre 2025 · 9:00 AM - 6:00 PM</p>
+  </header>
+  <main>
+    <section class="intro">
+      <h2>Conectando alumnos y empresarios</h2>
+      <p>
+        La <strong>Expo FCAS</strong> es un espacio creado para fortalecer los lazos entre
+        estudiantes de la <em>Facultad de Ciencias Administrativas y Sociales</em> y el sector empresarial.
+      </p>
+      <p>
+        A través de esta expo, podrás generar <strong>pasantías, prácticas profesionales</strong>
+        y nuevas oportunidades de desarrollo en un entorno colaborativo.
+      </p>
+    </section>
+    <section class="contador">
+      <h2>Faltan</h2>
+      <div id="countdown">
+        <div><span id="days">00</span><p>días</p></div>
+        <div><span id="hours">00</span><p>horas</p></div>
+        <div><span id="minutes">00</span><p>minutos</p></div>
+        <div><span id="seconds">00</span><p>segundos</p></div>
+      </div>
+    </section>
+    <section class="agenda">
+      <h2>Programa del evento</h2>
+      <ul>
+        <li>🎤 09:00 AM - Inauguración oficial</li>
+        <li>🏢 10:00 AM - Conferencia: "El futuro de la gestión empresarial"</li>
+        <li>📊 12:00 PM - Presentación de proyectos estudiantiles</li>
+        <li>🤝 02:00 PM - Networking empresarial</li>
+        <li>🎨 04:00 PM - Recorrido por la Galería de Artes</li>
+        <li>✨ 05:30 PM - Clausura</li>
+      </ul>
+    </section>
+    <section class="registro">
+      <h2>Regístrate aquí</h2>
+      <form>
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+        <label for="tipo">Soy:</label>
+        <select id="tipo" name="tipo">
+          <option value="alumno">Alumno</option>
+          <option value="empresario">Empresario</option>
+        </select>
+        <label for="empresa">Empresa (si aplica):</label>
+        <input type="text" id="empresa" name="empresa">
+        <button type="submit">Enviar registro</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Universidad Veracruzana - FCAS Xalapa</p>
+    <p>Contacto: <a href="mailto:expo.fcas@uv.mx">expo.fcas@uv.mx</a> | Síguenos en <a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+  </footer>
+</body>
+</html>
